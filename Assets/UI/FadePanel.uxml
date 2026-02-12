@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/FadePanel.uss" />
+    <ui:VisualElement name="FadeOverlay" class="fade-overlay" />
+</ui:UXML>
