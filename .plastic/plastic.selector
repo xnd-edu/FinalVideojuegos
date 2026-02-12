@@ -1,0 +1,4 @@
+repository "Plataformas 2D/Plataformas 2D@20067519455855@cloud"
+  path "/"
+    br "/main"
+    co "/main"

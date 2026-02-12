@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/MainMenu.uss?fileID=7433441132597879392&amp;guid=87a8be0d346a505458ba89d1098e56e0&amp;type=3#MainMenu" />
+    <ui:VisualElement name="MainPanel" style="flex-grow: 1; flex-direction: column-reverse; background-color: rgb(154, 205, 50); background-image: url(&quot;project://database/Assets/UI/menu_bg.png?fileID=2800000&amp;guid=681a219f6ea21be44903f2c9107097e6&amp;type=3#menu_bg&quot;); -unity-background-scale-mode: scale-and-crop;">
+        <ui:VisualElement name="Container">
+            <ui:Button text="Salir" name="SalirBtn" />
+            <ui:Button text="Jugar" name="PlayBtn" />
+            <ui:Label text="Pixel Adventure" name="TitleTxt" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

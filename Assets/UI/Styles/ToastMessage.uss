@@ -1,0 +1,54 @@
+:root {
+    /* Full screen container */
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    
+    /* Center horizontally, align to bottom */
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    
+    /* Prevent interaction with game */
+    picking-mode: Ignore;
+    
+    /* Bottom padding (responsive to screen size) */
+    padding-bottom: 5%;
+}
+
+#Label {
+    /* Background */
+    background-color: rgba(0, 0, 0, 0.85);
+    
+    /* Padding (responsive) */
+    padding-top: 1%;
+    padding-bottom: 1%;
+    padding-left: 2%;
+    padding-right: 2%;
+    min-width: 100px;
+    
+    /* Border radius */
+    border-radius: 12px;
+    
+    /* Text styling */
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+    font-size: 18px;
+    -unity-font-style: bold;
+    
+    /* Size constraints (responsive to screen width) */
+    width: auto;
+    max-width: 90%;
+    min-height: 40px;
+    
+    /* Text wrapping */
+    white-space: normal;
+    
+    /* Flexbox */
+    flex-shrink: 0;
+    
+    /* Allow interaction only with the label */
+    picking-mode: Position;
+}

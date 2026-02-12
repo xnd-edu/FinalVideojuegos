@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/Styles/GameHUD.uss?fileID=7433441132597879392&amp;guid=70bea158a189cc0468dd7f0b87d43495&amp;type=3#GameHUD" />
+    
+    <!-- Hearts Container -->
+    <ui:VisualElement name="HUD" style="position: absolute; top: 10px; left: 10px; flex-direction: row;">
+        <ui:VisualElement name="Corazon1" class="corazon" />
+        <ui:VisualElement name="Corazon2" class="corazon" />
+        <ui:VisualElement name="Corazon3" class="corazon" />
+    </ui:VisualElement>
+    
+    <!-- Score and Time Container -->
+    <ui:VisualElement name="InfoContainer" style="position: absolute; top: 10px; right: 10px; flex-direction: column;">
+        <ui:Label name="ScoreLabel" text="Score: 0" class="info-label" />
+        <ui:Label name="TimeLabel" text="Time: 0:00" class="info-label" />
+    </ui:VisualElement>
+</ui:UXML>

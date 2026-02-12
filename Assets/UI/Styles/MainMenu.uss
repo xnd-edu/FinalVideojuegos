@@ -1,0 +1,89 @@
+#MainPanel {
+    align-items: center;
+    justify-content: center;
+}
+
+Button {
+    align-self: center;
+    background-size: 100% 100%;
+    width: 50%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    background-color: rgba(211, 211, 211, 0.9);
+    filter: blur(5px);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    height: 10%;
+    font-size: 200%;
+    transition-timing-function: ease-out-sine, linear;
+    transition-duration: 0.2s, 0.8s;
+    opacity: 0;
+    transition-property: width, opacity;
+}
+
+#PlayBtn {
+    -unity-font-style: bold;
+    background-color: rgba(56, 172, 241, 0.9);
+}
+
+#SalirBtn {
+    margin-top: 6px;
+    margin-right: 6px;
+    margin-bottom: 16px;
+    margin-left: 6px;
+    -unity-font-style: normal;
+}
+
+#TitleTxt {
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    font-size: 300%;
+    top: 25%;
+    color: rgb(255, 255, 255);
+    left: auto;
+    width: 100%;
+    flex-grow: 1;
+    flex-shrink: 1;
+    position: absolute;
+}
+
+#Container {
+    flex-direction: column-reverse;
+    height: 80%;
+    width: 80%;
+}
+
+Button:hover {
+    border-top-width: 6px;
+    border-right-width: 6px;
+    border-bottom-width: 6px;
+    border-left-width: 6px;
+    border-left-color: rgb(232, 232, 232);
+    border-right-color: rgb(232, 232, 232);
+    border-top-color: rgb(232, 232, 232);
+    border-bottom-color: rgb(232, 232, 232);
+    width: 55%;
+}
+
+.button-visible {
+    align-self: center;
+    background-size: 100% 100%;
+    width: 50%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom-left-radius: 12px;
+    background-color: rgba(211, 211, 211, 0.9);
+    filter: blur(5px);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    height: 10%;
+    font-size: 200%;
+    opacity: 1;
+}

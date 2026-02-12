@@ -1,0 +1,23 @@
+.corazon {
+    width: 80px;
+    height: 80px;
+    margin-right: 5px;
+    background-image: url("project://database/Assets/UI/life.png?fileID=-3359916698839239071&guid=08f6c793ab9c66d48b530de1316e7f90&type=3#life_0");
+    transition-property: position;
+    transition-duration: 0.05s;
+    transition-timing-function: linear;
+}
+
+.corazon-vacio {
+    opacity: 0.3;
+}
+
+.info-label {
+    color: white;
+    font-size: 24px;
+    -unity-font-style: bold;
+    margin-bottom: 5px;
+    -unity-text-align: upper-right;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.8);
+}
+
